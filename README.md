@@ -25,11 +25,11 @@ I also take freelance work on [Upwork](https://www.upwork.com/freelancers/~01841
 
 ## Skills and tools
 
-- **Web:** Laravel, CodeIgniter, ReactJS, Node.js, ASP.NET, PHP, JavaScript, HTML, CSS, Bootstrap
-- **Data:** SQL, MySQL, Firebase
-- **Languages:** C, C++, C#, Java, Kotlin
-- **Game engines:** Godot, Unity
-- **Tools:** VS Code, Android Studio, Git, GitHub, Postman, Laragon, Figma, Canva, Claude, ChatGPT
+- **Front-end:** HTML, CSS, JavaScript, Bootstrap, ReactJS
+- **Back-end:** PHP, Laravel, CodeIgniter, Node.js, Express.js, EJS, ASP.NET, Laragon
+- **Database:** MySQL, SQL, MongoDB, Firebase
+- **Languages and game development:** C, C++, C#, Java, Kotlin, Python, Godot, Unity
+- **Tools:** VS Code, Android Studio, GitHub, Postman, Unity, Figma, Canva, Claude, ChatGPT
 
 ## About this site
 
@@ -72,7 +72,8 @@ python -m http.server 8000
 
 - **Text and links:** edit `index.html`. Each section has a comment above it (Hero, About, Skills, Tools, Projects, Contact).
 - **Add a project:** copy one `project-card` block in the Projects section, then change the title, stack, description, banner image and links.
-- **Add a skill or tool:** copy a `skill` or `tool` block and add an SVG icon to `assets/images/skills` or `assets/images/tools`.
+- **Add a skill:** add a `skill-chip` line to the right group in the Skills section (Front-end, Back-end, Database, or Languages) and put its SVG icon in `assets/images/skills`.
+- **Add a tool:** copy a `tool` block in the Tools section and add its SVG icon to `assets/images/tools`.
 - **Colors and effects:** the theme values are at the top of `assets/css/style.css` (the two `[data-bs-theme]` blocks).
 - **Contact form:** the form action in `index.html` points to a Formspree form. Replace the ID with your own if you fork this project.
 

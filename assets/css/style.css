@@ -180,7 +180,7 @@ a:hover{ color: var(--text-color); }
 # Glass surfaces (shared)
 --------------------------------------------------------------*/
 #things-i-love .card,
-.skill, .tool,
+.skill-group, .tool,
 .project-card, .freelance-card,
 .contact-form, .contact-links a,
 .theme-button, .social-icons a,
@@ -195,35 +195,35 @@ a:hover{ color: var(--text-color); }
 }
 
 /* gloss: top sheen + cursor spotlight */
-#things-i-love .card::before, .skill::before, .tool::before, .project-card::before, .freelance-card::before, .contact-form::before{
+#things-i-love .card::before, .skill-group::before, .tool::before, .project-card::before, .freelance-card::before, .contact-form::before{
     content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; pointer-events: none;
     background:
         linear-gradient(180deg, rgba(255,255,255,.20) 0%, rgba(255,255,255,0) 38%);
     opacity: .9; transition: opacity .3s ease;
 }
-[data-bs-theme="light"] #things-i-love .card::before, [data-bs-theme="light"] .skill::before, [data-bs-theme="light"] .tool::before,
+[data-bs-theme="light"] #things-i-love .card::before, [data-bs-theme="light"] .skill-group::before, [data-bs-theme="light"] .tool::before,
 [data-bs-theme="light"] .project-card::before, [data-bs-theme="light"] .freelance-card::before, [data-bs-theme="light"] .contact-form::before{
     background:
         linear-gradient(180deg, rgba(255,255,255,.7) 0%, rgba(255,255,255,0) 40%);
 }
 
 /* diagonal shine sweep on hover */
-#things-i-love .card::after, .skill::after, .tool::after, .project-card::after{
+#things-i-love .card::after, .skill-group::after, .tool::after, .project-card::after{
     content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; pointer-events: none;
     background: linear-gradient(105deg, transparent 38%, rgba(255,255,255,.26) 50%, transparent 62%);
     transform: translateX(-120%);
 }
-#things-i-love .card:hover::after, .skill:hover::after, .tool:hover::after, .project-card:hover::after{
+#things-i-love .card:hover::after, .skill-group:hover::after, .tool:hover::after, .project-card:hover::after{
     transform: translateX(120%); transition: transform .9s cubic-bezier(.2,.7,.2,1);
 }
 
 /* lift / 3D tilt (JS sets --rx / --ry on mouse devices) */
-#things-i-love .card, .skill, .tool, .project-card{
+#things-i-love .card, .skill-group, .tool, .project-card{
     overflow: hidden;
     transform: translateY(var(--lift, 0px));
     transition: transform .3s cubic-bezier(.2,.7,.2,1), box-shadow .3s ease, border-color .3s ease;
 }
-#things-i-love .card:hover, .skill:hover, .tool:hover, .project-card:hover{
+#things-i-love .card:hover, .skill-group:hover, .tool:hover, .project-card:hover{
     --lift: -6px;
     border-color: var(--glass-hover-border);
     box-shadow: var(--glass-hover-shadow), inset 0 1px 0 var(--glass-hi);
@@ -512,20 +512,47 @@ section:not(#hero){ content-visibility: auto; contain-intrinsic-size: auto 700px
 #skills{ padding: 100px 0; }
 #tools{ padding: 100px 0 80px; }
 .skills-container, .tools-container{ max-width: 1000px; margin-left: auto; margin-right: auto; }
+.skills-container{ max-width: 1080px; }
 
-.skill, .tool{ display: flex; align-items: center; flex-direction: column; padding: 18px 0; border-radius: 25px; }
+.tool{ display: flex; align-items: center; flex-direction: column; padding: 18px 0; border-radius: 25px; }
 
 /* logos are monochrome until hovered */
-.skill-image, .tool-image{
+.tool-image{
     width: 71px; padding: 8px;
     filter: var(--icon-filter);
     transition: transform .45s cubic-bezier(.2,.9,.3,1.4), filter .45s ease;
 }
-.skill:hover .skill-image, .tool:hover .tool-image{
+.tool:hover .tool-image{
     transform: translateY(-4px) scale(1.18) rotate(-4deg);
     filter: none;
 }
-.skill-name, .tool-name{ letter-spacing: 2px; font-size: 17px; padding-top: 5px; margin: 0; }
+.tool-name{ letter-spacing: 2px; font-size: 17px; padding-top: 5px; margin: 0; }
+
+
+/* grouped skills: Front-end / Back-end / Database / Languages */
+.skill-group{ height: 100%; padding: 26px 24px 28px; border-radius: var(--radius-lg); }
+.skill-group-head{ display: flex; align-items: center; gap: 16px; padding-bottom: 18px; margin-bottom: 20px; border-bottom: 1px solid var(--glass-border); }
+.skill-group .circle{
+    position: relative; flex: 0 0 auto; display: grid; place-items: center; width: 54px; height: 54px; border-radius: 50%;
+    font-size: 1.4rem; color: var(--on-sphere); background: var(--sphere); box-shadow: var(--sphere-shadow);
+}
+.skill-group-title{ margin: 0; font-family: var(--font-display); font-weight: 600; font-size: 1.3rem; color: var(--text-color); }
+.skill-group-sub{ margin: 2px 0 0; font-size: 13px; color: var(--muted-text); }
+.skill-list{ display: flex; flex-wrap: wrap; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.skill-chip{
+    display: inline-flex; align-items: center; gap: 9px; padding: 7px 15px 7px 9px;
+    font-size: 14px; font-weight: 400; letter-spacing: .3px; color: var(--text-color);
+    background: rgba(var(--accent-rgb), .05); border: 1px solid var(--glass-border); border-radius: 999px;
+    transition: transform .25s ease, border-color .25s ease, background-color .25s ease;
+}
+.skill-chip:hover{ transform: translateY(-2px); border-color: var(--glass-hover-border); background: rgba(var(--accent-rgb), .09); }
+.chip-icon{ width: 26px; height: 26px; flex: 0 0 auto; filter: var(--icon-filter); transition: filter .3s ease; }
+.skill-chip:hover .chip-icon{ filter: none; }
+[data-bs-theme="light"] .chip-icon{ filter: grayscale(1) contrast(1.3) brightness(.6); }
+[data-bs-theme="light"] .skill-chip:hover .chip-icon{ filter: none; }
+[data-bs-theme="dark"] .chip-icon.invert-dark, [data-bs-theme="dark"] .skill-chip:hover .chip-icon.invert-dark{ filter: invert(.85); }
+.skill-group-wide .skill-list{ gap: 12px; }
+@media (hover: none){ .skill-chip:hover{ transform: none; } }
 
 #timelines{ padding: 100px 0 80px; }
 
@@ -666,9 +693,15 @@ section:not(#hero){ content-visibility: auto; contain-intrinsic-size: auto 700px
 }
 @media (max-width: 576px){
     #things-i-love, #about, #skills, #tools, #projects, #contact{ padding-top: 56px; padding-bottom: 44px; }
-    .skill, .tool{ padding: 14px 0; border-radius: 20px; }
-    .skill-image, .tool-image{ width: 56px; }
-    .skill-name, .tool-name{ font-size: 14px; letter-spacing: 1px; text-align: center; }
+    .tool{ padding: 14px 0; border-radius: 20px; }
+    .tool-image{ width: 56px; }
+    .tool-name{ font-size: 14px; letter-spacing: 1px; text-align: center; }
+    .skill-group{ padding: 20px 16px 22px; }
+    .skill-group-head{ gap: 12px; padding-bottom: 14px; margin-bottom: 16px; }
+    .skill-group .circle{ width: 46px; height: 46px; font-size: 1.2rem; }
+    .skill-group-title{ font-size: 1.15rem; }
+    .skill-list{ gap: 8px; }
+    .skill-chip{ font-size: 13px; padding: 6px 12px 6px 8px; }
     .contact-form{ padding: 20px; }
     .contact-links a{ font-size: 13px; padding: .5rem .9rem; }
     .freelance-card{ padding: 20px 18px; }
@@ -676,14 +709,14 @@ section:not(#hero){ content-visibility: auto; contain-intrinsic-size: auto 700px
     .navbar .logo-name{ font-size: 1.1rem; }
 }
 @media (hover: none){
-    #things-i-love .card:hover, .skill:hover, .tool:hover, .project-card:hover{ --lift: 0px; }
-    #things-i-love .card::after, .skill::after, .tool::after, .project-card::after{ display: none; }
+    #things-i-love .card:hover, .skill-group:hover, .tool:hover, .project-card:hover{ --lift: 0px; }
+    #things-i-love .card::after, .skill-group::after, .tool::after, .project-card::after{ display: none; }
 }
 #backToTopButton.visible{ display: block; }
 @media (max-width: 576px){ #backToTopButton{ right: max(14px, env(safe-area-inset-right)); bottom: max(14px, env(safe-area-inset-bottom)); } }
 @media (prefers-reduced-motion: reduce){
     html{ scroll-behavior: auto; }
     .copyright-text .heart-icon, .in-progress::before{ animation: none !important; }
-    #things-i-love .card, .skill, .tool, .project-card{ transform: none !important; }
+    #things-i-love .card, .skill-group, .tool, .project-card{ transform: none !important; }
     .project-card .ph-phone .shot{ transition: none; }
 }
