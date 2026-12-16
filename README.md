@@ -2,7 +2,7 @@
 
 Personal portfolio of **Johnray Banggay**, a full-stack and game developer and BS Information Technology student at the University of the Visayas (expected graduation 2027), based in Talisay, Cebu, Philippines. I'm looking for an internship where I can work on real projects and learn from an experienced team.
 
-The site is a single, fast static page with a monochrome "glass" design and dark and light themes.
+The site is a single, fast static page with a monochrome design and dark and light themes. My portrait sits in the centre with the sections orbiting it as floating bubbles; clicking a bubble expands it into a panel with the details.
 
 <!-- Add your live link here once it is deployed -->
 <!-- **Live site:** https://your-username.github.io/your-repo/ -->
@@ -33,21 +33,24 @@ I also take freelance work on [Upwork](https://www.upwork.com/freelancers/~01841
 
 ## About this site
 
-- Plain HTML, CSS and JavaScript with Bootstrap 5, Bootstrap Icons and AOS (scroll reveal). No build step and no framework.
+- Plain HTML, CSS and JavaScript with Bootstrap Icons. No build step and no framework.
+- **Orbit home screen:** the portrait is in the centre, six bubbles (About, Skills, Tools, Projects, Interests, Contact) orbit it, and a ring of tiny tech icons orbits the other way. The orbit pauses while you hover a bubble.
+- **Click a bubble:** it grows into a full panel (circle reveal from the bubble, then staggered content). Close with the X, the Esc key, or a click outside the panel.
 - Responsive from small phones to wide desktops, with dark and light themes (the choice is remembered).
-- Built to be light: no background animations, backdrop blur only on the header and mobile menu, off-screen sections skipped until needed, lazy-loaded WebP images, and self-hosted fonts.
-- Respects `prefers-reduced-motion` and has visible keyboard focus.
+- Light on resources: self-hosted fonts, lazy-loaded WebP images, CSS-only animation.
+- Respects `prefers-reduced-motion` and has visible keyboard focus. Bubbles are real buttons, so they work with Tab and Enter.
 - Contact form sends through [Formspree](https://formspree.io) without leaving the page.
 
 ## Project structure
 
 ```
 .
-├── index.html
+├── index.html         the orbit version (current)
+├── index-panels.html  previous one-screen panel layout (kept as a backup)
 ├── README.md
 └── assets
-    ├── css        style.css (theme and layout), Bootstrap, Bootstrap Icons, AOS
-    ├── js         script.js (theme, scroll handler, contact form), Bootstrap, AOS
+    ├── css        orbit.css (theme, orbit layout, panels), Bootstrap Icons
+    ├── js         orbit.js (theme, bubble panels, parallax, contact form)
     ├── fonts      Rubik, Playfair Display, Agustina, Bootstrap Icons (self-hosted)
     └── images     profile photos, project screenshots, skill and tool icons
 ```
@@ -70,11 +73,13 @@ python -m http.server 8000
 
 ## Customize
 
-- **Text and links:** edit `index.html`. Each section has a comment above it (Hero, About, Skills, Tools, Projects, Contact).
-- **Add a project:** copy one `project-card` block in the Projects section, then change the title, stack, description, banner image and links.
-- **Add a skill:** add a `skill-chip` line to the right group in the Skills section (Front-end, Back-end, Database, or Languages) and put its SVG icon in `assets/images/skills`.
-- **Add a tool:** copy a `tool` block in the Tools section and add its SVG icon to `assets/images/tools`.
-- **Colors and effects:** the theme values are at the top of `assets/css/style.css` (the two `[data-bs-theme]` blocks).
+- **Text and links:** edit `index.html`. The left and right text sits next to the orbit; each panel's content is in the `<dialog>` blocks at the bottom.
+- **Add a skill:** add a `skill-chip` line to the right group inside `dlg-skills` and put its SVG icon in `assets/images/skills`.
+- **Add a tool:** copy a `tool` block inside `dlg-tools` and add its SVG icon to `assets/images/tools`.
+- **Add a project:** copy one `project` article inside `dlg-projects`.
+- **Change which icons orbit the photo:** edit the `ring-in` block in `index.html` (each tiny bubble has `data-open="skills"` or `"tools"` and an `--a` angle).
+- **Orbit speed and size:** `--spin` (seconds per turn) and the bubble sizes `--bs` / `--ts` are on `.stage` in `assets/css/orbit.css`.
+- **Colors and effects:** the theme values are at the top of `assets/css/orbit.css` (the `[data-bs-theme]` blocks).
 - **Contact form:** the form action in `index.html` points to a Formspree form. Replace the ID with your own if you fork this project.
 
 ## Contact

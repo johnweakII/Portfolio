@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#08080b">
+
+    <!-- Primary Meta Tags -->
+    <title>Johnray Banggay - Full-Stack & Game Developer</title>
+
+    <meta name="title" content="Johnray Banggay - Full-Stack & Game Developer">
+    <meta name="description" content="Johnray Banggay - Full-stack and game developer (Laravel, CodeIgniter, ReactJS, Godot, Unity) and BSIT student at the University of the Visayas, looking for an internship. See my games, apps and skills.">
+    <meta name="keywords" content="Johnray Banggay, Full-Stack Developer, Game Developer, Godot, Unity, Laravel, CodeIgniter, ReactJS, Portfolio, Internship, University of the Visayas">
+    <meta name="author" content="Johnray Banggay">
+
+    <!-- Open Graph Meta Tags / Facebook -->
+    <meta property="og:title" content="Johnray Banggay - Full-Stack & Game Developer">
+    <meta property="og:description" content="Full-stack and game developer, BSIT student at the University of the Visayas, looking for an internship.">
+    <meta property="og:image" content="assets/images/banner.webp">
+    <meta property="og:url" content="/">
+    <meta property="og:type" content="website">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Johnray Banggay - Full-Stack & Game Developer">
+    <meta name="twitter:description" content="Full-stack and game developer, BSIT student at the University of the Visayas, looking for an internship.">
+    <meta name="twitter:image" content="assets/images/banner.webp">
+
+    <!-- Favicon -->
+    <link rel="icon" href="assets/images/jb.webp" type="image/webp">
+
+    <!-- Google Fonts: Rubik -->
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="assets/css/panels.css">
+    <!-- Preload the first things the visitor sees -->
+    <link rel="preload" href="assets/fonts/rubik-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/playfair-display-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/images/profile.webp" as="image" type="image/webp" fetchpriority="high">
+
+</head>
+
+<body data-bs-theme="dark">
+    <script>try{var t=localStorage.getItem("theme");if(t)document.body.setAttribute("data-bs-theme",t)}catch(e){}</script>
+
+    <div class="app">
+
+    <!-- Header -->
+    <header class="topbar">
+        <a href="#hero" class="logo" aria-label="Johnray Banggay">
+            <span>&lt;</span>
+            <span class="logo-name">Johnray Banggay</span>
+            <span>/&gt;</span>
+        </a>
+        <nav class="topnav" aria-label="Sections">
+            <button type="button" data-open="about">About</button>
+            <button type="button" data-open="skills">Skills</button>
+            <button type="button" data-open="projects">Projects</button>
+            <button type="button" data-open="contact">Contact</button>
+            <button class="icon-btn" id="switchTheme" type="button" aria-label="Switch theme"><i class="bi bi-brightness-high-fill"></i></button>
+        </nav>
+    </header>
+
+    <main class="board">
+
+        <!-- Hero -->
+        <section class="panel p-hero" id="hero">
+            <div class="hero-text">
+                <span class="hero-hello">Hello, I'm</span>
+                <h1 class="hero-name">Johnray Banggay</h1>
+                <span class="hero-role"><i class="bi bi-stars"></i> Full-Stack &amp; Game Developer</span>
+                <p class="hero-tagline">I build web apps with <span class="underline">Laravel</span>, <span class="underline">CodeIgniter</span> and <span class="underline">ReactJS</span>, and 2D/3D games that I publish on itch.io. BSIT student at the University of the Visayas, looking for an <span class="underline">internship</span> where I can learn from a real team and ship real work.</p>
+                <div class="hero-actions">
+                    <div class="social-icons">
+                        <a href="https://github.com/johnweakII" aria-label="GitHub" target="_blank" rel="noopener"><i class="bi bi-github"></i></a>
+                        <a href="https://www.linkedin.com/in/johnray-banggay-25791a456/" aria-label="LinkedIn" target="_blank" rel="noopener"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                    <button type="button" class="btn-main" data-open="contact"><i class="bi bi-envelope"></i> Contact Me</button>
+                    <button type="button" class="btn-soft" data-open="projects">View Portfolio <i class="bi bi-arrow-up-right-circle"></i></button>
+                </div>
+            </div>
+            <div class="hero-portrait">
+                <img src="assets/images/profile.webp" srcset="assets/images/profile-sm.webp 480w, assets/images/profile.webp 900w" sizes="(max-width: 991px) 200px, 360px" width="900" height="900" alt="Portrait of Johnray Banggay" fetchpriority="high" decoding="async">
+            </div>
+        </section>
+
+        <!-- About Me -->
+        <section class="panel p-about" id="about" data-tile="about">
+            <div class="panel-head">
+                <div class="badge-icon"><i class="bi bi-person"></i></div>
+                <div>
+                    <h2 class="panel-title">About Me</h2>
+                    <p class="panel-sub">But who am I?</p>
+                </div>
+            </div>
+            <div class="panel-body">
+                <p class="about-preview">Hi, I'm Johnray Banggay, a full-stack and game developer from Talisay, Cebu. I am a BS Information Technology student at the University of the Visayas (expected graduation 2027). I build web applications with Laravel, CodeIgniter and ReactJS, and I make games and Android apps.</p>
+            </div>
+            <div class="panel-foot"><button type="button" class="more" data-open="about">See more <i class="bi bi-arrows-angle-expand"></i></button></div>
+        </section>
+
+        <!-- Things I Love -->
+        <section class="panel p-love" id="things-i-love" data-tile="love">
+            <div class="panel-head">
+                <div class="badge-icon"><i class="bi bi-heart"></i></div>
+                <div>
+                    <h2 class="panel-title">Things I Love</h2>
+                    <p class="panel-sub">Interests</p>
+                </div>
+            </div>
+            <div class="panel-body">
+                <div class="love-grid">
+                    <div class="love-mini"><i class="bi bi-controller"></i><span>Game Development</span></div>
+                    <div class="love-mini"><i class="bi bi-code-slash"></i><span>Web Development</span></div>
+                    <div class="love-mini"><i class="bi bi-compass"></i><span>Exploring</span></div>
+                    <div class="love-mini"><i class="bi bi-graph-up-arrow"></i><span>Expanding</span></div>
+                </div>
+            </div>
+            <div class="panel-foot"><button type="button" class="more" data-open="love">See more <i class="bi bi-arrows-angle-expand"></i></button></div>
+        </section>
+
+        <!-- Skills -->
+        <section class="panel p-skills" id="skills" data-tile="skills">
+            <div class="panel-head">
+                <div class="badge-icon"><i class="bi bi-lightning-charge"></i></div>
+                <div>
+                    <h2 class="panel-title">Skills</h2>
+                    <p class="panel-sub">What do I know?</p>
+                </div>
+            </div>
+            <div class="panel-body">
+                <div class="skill-rows">
+                    <div>
+                        <h3 class="skill-row-title"><i class="bi bi-window-desktop"></i>Front-end</h3>
+                        <ul class="icon-strip"><li><img class="" src="assets/images/skills/HTML.svg" width="22" height="22" loading="lazy" decoding="async" alt="HTML" title="HTML"></li><li><img class="" src="assets/images/skills/CSS.svg" width="22" height="22" loading="lazy" decoding="async" alt="CSS" title="CSS"></li><li><img class="" src="assets/images/skills/JS.svg" width="22" height="22" loading="lazy" decoding="async" alt="JavaScript" title="JavaScript"></li><li><img class="" src="assets/images/skills/Bootstrap.svg" width="22" height="22" loading="lazy" decoding="async" alt="Bootstrap" title="Bootstrap"></li><li><img class="" src="assets/images/skills/ReactJS.svg" width="22" height="22" loading="lazy" decoding="async" alt="ReactJS" title="ReactJS"></li></ul>
+                    </div>
+                    <div>
+                        <h3 class="skill-row-title"><i class="bi bi-hdd-network"></i>Back-end</h3>
+                        <ul class="icon-strip"><li><img class="" src="assets/images/skills/PHP.svg" width="22" height="22" loading="lazy" decoding="async" alt="PHP" title="PHP"></li><li><img class="" src="assets/images/skills/Laravel.svg" width="22" height="22" loading="lazy" decoding="async" alt="Laravel" title="Laravel"></li><li><img class="" src="assets/images/skills/CodeIgniter.svg" width="22" height="22" loading="lazy" decoding="async" alt="CodeIgniter" title="CodeIgniter"></li><li><img class="" src="assets/images/skills/NodeJS.svg" width="22" height="22" loading="lazy" decoding="async" alt="Node.js" title="Node.js"></li><li><img class="invert-dark" src="assets/images/skills/ExpressJS.svg" width="22" height="22" loading="lazy" decoding="async" alt="Express.js" title="Express.js"></li><li><img class="" src="assets/images/skills/EJS.svg" width="22" height="22" loading="lazy" decoding="async" alt="EJS" title="EJS"></li><li><img class="" src="assets/images/skills/ASPNET.svg" width="22" height="22" loading="lazy" decoding="async" alt="ASP.NET" title="ASP.NET"></li><li><img class="" src="assets/images/skills/Laragon.svg" width="22" height="22" loading="lazy" decoding="async" alt="Laragon" title="Laragon"></li></ul>
+                    </div>
+                    <div>
+                        <h3 class="skill-row-title"><i class="bi bi-database"></i>Database</h3>
+                        <ul class="icon-strip"><li><img class="" src="assets/images/skills/MySQL.svg" width="22" height="22" loading="lazy" decoding="async" alt="MySQL" title="MySQL"></li><li><img class="" src="assets/images/skills/SQL.svg" width="22" height="22" loading="lazy" decoding="async" alt="SQL" title="SQL"></li><li><img class="" src="assets/images/skills/MongoDB.svg" width="22" height="22" loading="lazy" decoding="async" alt="MongoDB" title="MongoDB"></li><li><img class="" src="assets/images/skills/Firebase.svg" width="22" height="22" loading="lazy" decoding="async" alt="Firebase" title="Firebase"></li></ul>
+                    </div>
+                    <div>
+                        <h3 class="skill-row-title"><i class="bi bi-controller"></i>Languages &amp; Game Development</h3>
+                        <ul class="icon-strip"><li><img class="" src="assets/images/skills/C.svg" width="22" height="22" loading="lazy" decoding="async" alt="C" title="C"></li><li><img class="" src="assets/images/skills/Cpp.svg" width="22" height="22" loading="lazy" decoding="async" alt="C++" title="C++"></li><li><img class="" src="assets/images/skills/CSharp.svg" width="22" height="22" loading="lazy" decoding="async" alt="C#" title="C#"></li><li><img class="" src="assets/images/skills/Java.svg" width="22" height="22" loading="lazy" decoding="async" alt="Java" title="Java"></li><li><img class="" src="assets/images/skills/Kotlin.svg" width="22" height="22" loading="lazy" decoding="async" alt="Kotlin" title="Kotlin"></li><li><img class="" src="assets/images/skills/Python.svg" width="22" height="22" loading="lazy" decoding="async" alt="Python" title="Python"></li><li><img class="" src="assets/images/skills/Godot.svg" width="22" height="22" loading="lazy" decoding="async" alt="Godot" title="Godot"></li><li><img class="" src="assets/images/skills/Unity.svg" width="22" height="22" loading="lazy" decoding="async" alt="Unity" title="Unity"></li></ul>
+                    </div>
+                </div>
+            </div>
+            <div class="panel-foot"><button type="button" class="more" data-open="skills">See more <i class="bi bi-arrows-angle-expand"></i></button></div>
+        </section>
+
+        <!-- Tools -->
+        <section class="panel p-tools" id="tools" data-tile="tools">
+            <div class="panel-head">
+                <div class="badge-icon"><i class="bi bi-tools"></i></div>
+                <div>
+                    <h2 class="panel-title">Tools</h2>
+                    <p class="panel-sub">What I use?</p>
+                </div>
+            </div>
+            <div class="panel-body">
+                <ul class="tool-strip"><li><img src="assets/images/tools/vscode.svg" width="42" height="42" loading="lazy" decoding="async" alt="VS Code" title="VS Code"></li><li><img src="assets/images/tools/AndroidStudio.svg" width="42" height="42" loading="lazy" decoding="async" alt="Android Studio" title="Android Studio"></li><li><img src="assets/images/tools/github.svg" width="42" height="42" loading="lazy" decoding="async" alt="GitHub" title="GitHub"></li><li><img src="assets/images/tools/Claude.svg" width="42" height="42" loading="lazy" decoding="async" alt="Claude" title="Claude"></li><li><img src="assets/images/tools/ChatGPT.svg" width="42" height="42" loading="lazy" decoding="async" alt="ChatGPT" title="ChatGPT"></li><li><img src="assets/images/tools/Figma.svg" width="42" height="42" loading="lazy" decoding="async" alt="Figma" title="Figma"></li><li><img src="assets/images/tools/canva.svg" width="42" height="42" loading="lazy" decoding="async" alt="Canva" title="Canva"></li><li><img src="assets/images/tools/Unity.svg" width="42" height="42" loading="lazy" decoding="async" alt="Unity" title="Unity"></li><li><img src="assets/images/tools/Postman.svg" width="42" height="42" loading="lazy" decoding="async" alt="Postman" title="Postman"></li><li><img src="assets/images/tools/Godot.svg" width="42" height="42" loading="lazy" decoding="async" alt="Godot" title="Godot"></li></ul>
+            </div>
+            <div class="panel-foot"><button type="button" class="more" data-open="tools">See more <i class="bi bi-arrows-angle-expand"></i></button></div>
+        </section>
+
+        <!-- Projects -->
+        <section class="panel p-projects" id="projects" data-tile="projects">
+            <div class="panel-head">
+                <div class="badge-icon"><i class="bi bi-collection"></i></div>
+                <div>
+                    <h2 class="panel-title">Projects</h2>
+                    <p class="panel-sub">What I've done?</p>
+                </div>
+            </div>
+            <div class="panel-body">
+                <ul class="proj-rows">
+                    <li class="proj-row"><img class="proj-thumb" src="assets/images/projects/flood-control.webp" width="128" height="76" loading="lazy" decoding="async" alt=""><div><b>Flood Control</b><small>Godot | 2D Platformer | Windows &amp; Android</small></div></li>
+                    <li class="proj-row"><img class="proj-thumb" src="assets/images/projects/opera-title.webp" width="128" height="76" loading="lazy" decoding="async" alt=""><div><b>Opera</b><small>Unity | 3D Horror | Puzzle | Windows</small></div></li>
+                    <li class="proj-row"><img class="proj-thumb" src="assets/images/projects/study-planner.webp" width="128" height="76" loading="lazy" decoding="async" alt=""><div><b>Smart Study Planner</b><small>Android Studio | Kotlin | Mobile App</small></div></li>
+                </ul>
+            </div>
+            <div class="panel-foot"><button type="button" class="more" data-open="projects">See more <i class="bi bi-arrows-angle-expand"></i></button></div>
+        </section>
+
+        <!-- Contact -->
+        <section class="panel p-contact" id="contact" data-tile="contact">
+            <div class="panel-head">
+                <div class="badge-icon"><i class="bi bi-chat-dots"></i></div>
+                <div>
+                    <h2 class="panel-title">Get In Touch</h2>
+                    <p class="panel-sub">What's next!</p>
+                </div>
+            </div>
+            <div class="panel-body">
+                <ul class="contact-list">
+                    <li><a href="mailto:johnraybanggay@gmail.com"><i class="bi bi-envelope"></i> johnraybanggay@gmail.com</a></li>
+                    <li><a href="https://github.com/johnweakII" target="_blank" rel="noopener"><i class="bi bi-github"></i> GitHub</a></li>
+                    <li><a href="https://www.linkedin.com/in/johnray-banggay-25791a456/" target="_blank" rel="noopener"><i class="bi bi-linkedin"></i> LinkedIn</a></li>
+                    <li><a href="https://johnweakii.itch.io" target="_blank" rel="noopener"><i class="bi bi-joystick"></i> itch.io</a></li>
+                    <li><a href="https://www.upwork.com/freelancers/~018413e5022d893fe5" target="_blank" rel="noopener"><i class="bi bi-briefcase"></i> Upwork</a></li>
+                </ul>
+            </div>
+            <div class="panel-foot"><button type="button" class="more" data-open="contact">See more <i class="bi bi-arrows-angle-expand"></i></button></div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="foot">
+        <p class="m-0">Made with <span>Bootstrap, HTML, CSS, JS</span> and a dash of <span class="heart-icon"><i class="bi bi-hearts"></i></span> by <span>Johnray</span>.</p>
+    </footer>
+
+    </div>
+
+    <!-- ===================== See more: full details ===================== -->
+
+    <!-- About Me -->
+    <dialog class="dlg" id="dlg-about" aria-labelledby="t-about">
+        <div class="dlg-head">
+            <div class="badge-icon"><i class="bi bi-person"></i></div>
+            <div><h2 id="t-about">About Me</h2><p>A quick introduction</p></div>
+            <button type="button" class="dlg-close" data-close aria-label="Close"><i class="bi bi-x"></i></button>
+        </div>
+        <div class="dlg-body">
+            <span class="sub-label">But who am I?</span>
+            <div class="about-full">
+                <img src="assets/images/profile.webp" width="900" height="900" alt="Johnray Banggay" loading="lazy" decoding="async">
+                <div>
+                    <p>Hi, I'm Johnray Banggay, a full-stack and game developer from Talisay, Cebu. I am a BS Information Technology student at the University of the Visayas (expected graduation 2027). I build web applications with Laravel, CodeIgniter and ReactJS, and I make games and Android apps.</p>
+                    <p>So far I have published two games on itch.io, <a href="https://johnweakii.itch.io/flood-control" target="_blank" rel="noopener">Flood Control</a> and <a href="https://johnweakii.itch.io/opera" target="_blank" rel="noopener">Opera</a>, and built an Android study planner app. I am comfortable on both the front end and the back end, from the database and server logic to the interface people see.</p>
+                    <p>I am looking for an internship where I can contribute to real projects and learn from experienced developers. If you have an opening, I would love to hear from you.</p>
+                </div>
+            </div>
+        </div>
+    </dialog>
+
+    <!-- Things I Love -->
+    <dialog class="dlg" id="dlg-love" aria-labelledby="t-love">
+        <div class="dlg-head">
+            <div class="badge-icon"><i class="bi bi-heart"></i></div>
+            <div><h2 id="t-love">Things I Love</h2><p>Interests</p></div>
+            <button type="button" class="dlg-close" data-close aria-label="Close"><i class="bi bi-x"></i></button>
+        </div>
+        <div class="dlg-body">
+            <div class="love-full">
+                <div class="love-card"><div class="badge-icon"><i class="bi bi-controller"></i></div><div><h3>Game Development</h3><p>I enjoy turning rules, logic and ideas into something people can actually play, and I publish my games on itch.io.</p></div></div>
+                <div class="love-card"><div class="badge-icon"><i class="bi bi-code-slash"></i></div><div><h3>Web Development</h3><p>From the interface to the database, I like building complete web applications with Laravel, CodeIgniter and ReactJS.</p></div></div>
+                <div class="love-card"><div class="badge-icon"><i class="bi bi-compass"></i></div><div><h3>Exploring</h3><p>I like trying new tools, frameworks and approaches to find out how they work and where they fit best.</p></div></div>
+                <div class="love-card"><div class="badge-icon"><i class="bi bi-graph-up-arrow"></i></div><div><h3>Expanding</h3><p>I keep growing my skills, learning something new with every project and improving on what I built before.</p></div></div>
+            </div>
+        </div>
+    </dialog>
+
+    <!-- Skills -->
+    <dialog class="dlg" id="dlg-skills" aria-labelledby="t-skills">
+        <div class="dlg-head">
+            <div class="badge-icon"><i class="bi bi-lightning-charge"></i></div>
+            <div><h2 id="t-skills">Skills</h2><p>The technologies I work with, grouped by what they are used for:</p></div>
+            <button type="button" class="dlg-close" data-close aria-label="Close"><i class="bi bi-x"></i></button>
+        </div>
+        <div class="dlg-body">
+            <span class="sub-label">What do I know?</span>
+            <div class="skills-full">
+                    <div class="skill-group">
+                        <div class="skill-group-head">
+                            <div class="badge-icon"><i class="bi bi-window-desktop"></i></div>
+                            <div>
+                                <h3>Front-end</h3>
+                                <p>Interfaces and layouts</p>
+                            </div>
+                        </div>
+                        <ul class="skill-list">
+                                <li class="skill-chip"><img class="chip-icon" src="assets/images/skills/HTML.svg" width="24" height="24" loading="lazy" decoding="async" alt=""><span>HTML</span></li>
+                                <li class="skill-chip"><img class="chip-icon" src="assets/images/skills/CSS.svg" width="24" height="24" loading="lazy" decoding="async" alt=""><span>CSS</span></li>
+                                <li class="skill-chip"><img class="chip-icon" src="assets/images/skills/JS.svg" width="24" height="24" loading="lazy" decoding="async" alt=""><span>JavaScript</span></li>
+                                <li class="skill-chip"><img class="chip-icon" src="assets/images/skills/Bootstrap.svg" width="24" height="24" loading="lazy" decoding="async" alt=""><span>Bootstrap</span></li>
+                                <li class="skill-chip"><img class="chip-icon" src="assets/images/skills/ReactJS.svg" width="24" height="24" loading="lazy" decoding="async" alt=""><span>ReactJS</span></li>
+                        </ul>
+                    </div>
+                    <div class="skill-group">
+                        <div class="skill-group-head">
+                            <div class="badge-icon"><i class="bi bi-hdd-network"></i></div>
+                            <div>
+                                <h3>Back-end</h3>
+                                <p>Servers, APIs and app logic</p>
+                            </div>
+                        </div>
+                        <ul class="skill-list">
+                                <li class="skill-chip"><img class="chip-icon" src="assets/images/skills/PHP.svg" width="24" height="24" loading="lazy" decoding="async" alt=""><span>PHP</span></li>
+                                <li class="skill-chip"><img class="chip-icon" src="assets/images/skills/Laravel.svg" width="24" height="24" loading="lazy" decoding="async" alt=""><span>Laravel</span></li>
+                                <li class="skill-chip"><img class="chip-icon" src="assets/images/skills/CodeIgniter.svg" width="24" height="24" loading="lazy" decoding="async" alt=""><span>CodeIgniter</span></li>
+                                <li class="skill-chip"><img class="chip-icon" src="assets/images/skills/NodeJS.svg" width="24" height="24" loading="lazy" decoding="async" alt=""><span>Node.js</span></li>
+                                <li class="skill-chip"><img class="chip-icon invert-dark" src="assets/images/skills/ExpressJS.svg" width="24" height="24" loading="lazy" decoding="async" alt=""><span>Express.js</span></li>
+                                <li class="skill-chip"><img class="chip-icon" src="assets/images/skills/EJS.svg" width="24" height="24" loading="lazy" decoding="async" alt=""><span>EJS</span></li>
+                                <li class="skill-chip"><img class="chip-icon" src="assets/images/skills/ASPNET.svg" width="24" height="24" loading="lazy" decoding="async" alt=""><span>ASP.NET</span></li>
+                                <li class="skill-chip"><img class="chip-icon" src="assets/images/skills/Laragon.svg" width="24" height="24" loading="lazy" decoding="async" alt=""><span>Laragon</span></li>
+                        </ul>
+                    </div>
+                    <div class="skill-group">
+                        <div class="skill-group-head">
+                            <div class="badge-icon"><i class="bi bi-database"></i></div>
+                            <div>
+                                <h3>Database</h3>
+                                <p>Storing and querying data</p>
+                            </div>
+                        </div>
+                        <ul class="skill-list">
+                                <li class="skill-chip"><img class="chip-icon" src="assets/images/skills/MySQL.svg" width="24" height="24" loading="lazy" decoding="async" alt=""><span>MySQL</span></li>
+                                <li class="skill-chip"><img class="chip-icon" src="assets/images/skills/SQL.svg" width="24" height="24" loading="lazy" decoding="async" alt=""><span>SQL</span></li>
+                                <li class="skill-chip"><img class="chip-icon" src="assets/images/skills/MongoDB.svg" width="24" height="24" loading="lazy" decoding="async" alt=""><span>MongoDB</span></li>
+                                <li class="skill-chip"><img class="chip-icon" src="assets/images/skills/Firebase.svg" width="24" height="24" loading="lazy" decoding="async" alt=""><span>Firebase</span></li>
+                        </ul>
+                    </div>
+                    <div class="skill-group">
+                        <div class="skill-group-head">
+                            <div class="badge-icon"><i class="bi bi-controller"></i></div>
+                            <div>
+                                <h3>Languages &amp; Game Development</h3>
+                                <p>Programming languages for apps and games, and the engines I build them in</p>
+                            </div>
+                        </div>
+                        <ul class="skill-list">
+                                <li class="skill-chip"><img class="chip-icon" src="assets/images/skills/C.svg" width="24" height="24" loading="lazy" decoding="async" alt=""><span>C</span></li>
+                                <li class="skill-chip"><img class="chip-icon" src="assets/images/skills/Cpp.svg" width="24" height="24" loading="lazy" decoding="async" alt=""><span>C++</span></li>
+                                <li class="skill-chip"><img class="chip-icon" src="assets/images/skills/CSharp.svg" width="24" height="24" loading="lazy" decoding="async" alt=""><span>C#</span></li>
+                                <li class="skill-chip"><img class="chip-icon" src="assets/images/skills/Java.svg" width="24" height="24" loading="lazy" decoding="async" alt=""><span>Java</span></li>
+                                <li class="skill-chip"><img class="chip-icon" src="assets/images/skills/Kotlin.svg" width="24" height="24" loading="lazy" decoding="async" alt=""><span>Kotlin</span></li>
+                                <li class="skill-chip"><img class="chip-icon" src="assets/images/skills/Python.svg" width="24" height="24" loading="lazy" decoding="async" alt=""><span>Python</span></li>
+                                <li class="skill-chip"><img class="chip-icon" src="assets/images/skills/Godot.svg" width="24" height="24" loading="lazy" decoding="async" alt=""><span>Godot</span></li>
+                                <li class="skill-chip"><img class="chip-icon" src="assets/images/skills/Unity.svg" width="24" height="24" loading="lazy" decoding="async" alt=""><span>Unity</span></li>
+                        </ul>
+                    </div>
+            </div>
+        </div>
+    </dialog>
+
+    <!-- Tools -->
+    <dialog class="dlg" id="dlg-tools" aria-labelledby="t-tools">
+        <div class="dlg-head">
+            <div class="badge-icon"><i class="bi bi-tools"></i></div>
+            <div><h2 id="t-tools">Tools</h2><p>The tools I use to design, build, test and ship my work:</p></div>
+            <button type="button" class="dlg-close" data-close aria-label="Close"><i class="bi bi-x"></i></button>
+        </div>
+        <div class="dlg-body">
+            <span class="sub-label">What I use?</span>
+            <ul class="tools-full">
+                    <li class="tool"><img src="assets/images/tools/vscode.svg" width="58" height="58" loading="lazy" decoding="async" alt="VS Code"><p>VS Code</p></li>
+                    <li class="tool"><img src="assets/images/tools/AndroidStudio.svg" width="58" height="58" loading="lazy" decoding="async" alt="Android Studio"><p>Android Studio</p></li>
+                    <li class="tool"><img src="assets/images/tools/github.svg" width="58" height="58" loading="lazy" decoding="async" alt="GitHub"><p>GitHub</p></li>
+                    <li class="tool"><img src="assets/images/tools/Claude.svg" width="58" height="58" loading="lazy" decoding="async" alt="Claude"><p>Claude</p></li>
+                    <li class="tool"><img src="assets/images/tools/ChatGPT.svg" width="58" height="58" loading="lazy" decoding="async" alt="ChatGPT"><p>ChatGPT</p></li>
+                    <li class="tool"><img src="assets/images/tools/Figma.svg" width="58" height="58" loading="lazy" decoding="async" alt="Figma"><p>Figma</p></li>
+                    <li class="tool"><img src="assets/images/tools/canva.svg" width="58" height="58" loading="lazy" decoding="async" alt="Canva"><p>Canva</p></li>
+                    <li class="tool"><img src="assets/images/tools/Unity.svg" width="58" height="58" loading="lazy" decoding="async" alt="Unity"><p>Unity</p></li>
+                    <li class="tool"><img src="assets/images/tools/Postman.svg" width="58" height="58" loading="lazy" decoding="async" alt="Postman"><p>Postman</p></li>
+                    <li class="tool"><img src="assets/images/tools/Godot.svg" width="58" height="58" loading="lazy" decoding="async" alt="Godot"><p>Godot</p></li>
+            </ul>
+        </div>
+    </dialog>
+
+    <!-- Projects -->
+    <dialog class="dlg" id="dlg-projects" aria-labelledby="t-projects">
+        <div class="dlg-head">
+            <div class="badge-icon"><i class="bi bi-collection"></i></div>
+            <div><h2 id="t-projects">Projects</h2><p>What I've done?</p></div>
+            <button type="button" class="dlg-close" data-close aria-label="Close"><i class="bi bi-x"></i></button>
+        </div>
+        <div class="dlg-body">
+            <div class="projects-full">
+                <article class="project">
+                    <div class="project-top">
+                        <img class="icon" src="assets/images/skills/Godot.svg" width="44" height="44" alt="" decoding="async">
+                        <div class="titles"><b>Flood Control</b><small>Godot | 2D Platformer | Windows &amp; Android</small></div>
+                        <a href="https://johnweakii.itch.io/flood-control" class="btn-main" target="_blank" rel="noopener">Play</a>
+                    </div>
+                    <p class="description">Floodwaters are rising. Climb out of the drainage system, dodge enemies and obstacles, and use tools like a glider and boosts to survive.</p>
+                    <div class="banner-swap">
+                        <img src="assets/images/projects/flood-control.webp" class="swap-a" width="1280" height="720" alt="Flood Control main menu" loading="lazy">
+                        <img src="assets/images/projects/flood-control-2.webp" class="swap-b" width="1280" height="720" alt="Flood Control gameplay" loading="lazy">
+                        <a class="project-link" href="https://johnweakii.itch.io/flood-control" target="_blank" rel="noopener" aria-label="Open Flood Control"><i class="bi bi-arrow-up-right-circle"></i></a>
+                    </div>
+                </article>
+                <article class="project">
+                    <div class="project-top">
+                        <img class="icon" src="assets/images/skills/Unity.svg" width="44" height="44" alt="" decoding="async">
+                        <div class="titles"><b>Opera</b><small>Unity | 3D Horror | Puzzle | Windows</small></div>
+                        <a href="https://johnweakii.itch.io/opera" class="btn-main" target="_blank" rel="noopener">Play</a>
+                    </div>
+                    <p class="description">Trapped in a dark bunker, find the passkey on six computers using Wordle-style clues, while a mysterious lady hunts you.</p>
+                    <div class="banner-swap">
+                        <img src="assets/images/projects/opera-title.webp" class="swap-a" width="1280" height="720" alt="Opera title art" loading="lazy" decoding="async">
+                        <img src="assets/images/projects/opera-game.webp" class="swap-b" width="1280" height="720" alt="Opera gameplay: a computer terminal in the dark bunker" loading="lazy" decoding="async">
+                        <a class="project-link" href="https://johnweakii.itch.io/opera" target="_blank" rel="noopener" aria-label="Open Opera"><i class="bi bi-arrow-up-right-circle"></i></a>
+                    </div>
+                </article>
+                <article class="project">
+                    <div class="project-top">
+                        <img class="icon" src="assets/images/tools/AndroidStudio.svg" width="44" height="44" alt="" decoding="async">
+                        <div class="titles"><b>Smart Study Planner</b><small>Android Studio | Kotlin | Mobile App</small></div>
+                        <a href="https://github.com/johnweakII/FinalProject_SmartStudyPlanner_Banggay" class="btn-main" target="_blank" rel="noopener">Code</a>
+                    </div>
+                    <p class="description">An Android app that helps students manage courses, tasks and a calendar, with today, tomorrow and next 7 days views.</p>
+                    <div class="banner-swap">
+                        <img class="shot" src="assets/images/projects/study-planner.webp" width="535" height="1100" alt="Smart Study Planner home screen" loading="lazy">
+                        <a class="project-link" href="https://github.com/johnweakII/FinalProject_SmartStudyPlanner_Banggay" target="_blank" rel="noopener" aria-label="Open Smart Study Planner"><i class="bi bi-arrow-up-right-circle"></i></a>
+                    </div>
+                </article>
+            </div>
+            <div class="freelance">
+                <div class="badge-icon"><i class="bi bi-briefcase"></i></div>
+                <div class="txt">
+                    <h3>Freelance on Upwork</h3>
+                    <p>I also take on freelance work. Visit my profile to see my freelance background.</p>
+                </div>
+                <a href="https://www.upwork.com/freelancers/~018413e5022d893fe5" class="btn-main" target="_blank" rel="noopener">View Upwork Profile <i class="bi bi-arrow-up-right"></i></a>
+            </div>
+        </div>
+    </dialog>
+
+    <!-- Contact -->
+    <dialog class="dlg" id="dlg-contact" aria-labelledby="t-contact">
+        <div class="dlg-head">
+            <div class="badge-icon"><i class="bi bi-chat-dots"></i></div>
+            <div><h2 id="t-contact">Get In Touch</h2><p>Have an internship opening or a project in mind? Send me a message and I will get back to you.</p></div>
+            <button type="button" class="dlg-close" data-close aria-label="Close"><i class="bi bi-x"></i></button>
+        </div>
+        <div class="dlg-body">
+            <span class="sub-label">What's next!</span>
+            <div class="contact-full">
+                <ul class="contact-list">
+                    <li><a href="mailto:johnraybanggay@gmail.com"><i class="bi bi-envelope"></i> johnraybanggay@gmail.com</a></li>
+                    <li><a href="https://github.com/johnweakII" target="_blank" rel="noopener"><i class="bi bi-github"></i> GitHub</a></li>
+                    <li><a href="https://www.linkedin.com/in/johnray-banggay-25791a456/" target="_blank" rel="noopener"><i class="bi bi-linkedin"></i> LinkedIn</a></li>
+                    <li><a href="https://johnweakii.itch.io" target="_blank" rel="noopener"><i class="bi bi-joystick"></i> itch.io</a></li>
+                    <li><a href="https://www.upwork.com/freelancers/~018413e5022d893fe5" target="_blank" rel="noopener"><i class="bi bi-briefcase"></i> Upwork</a></li>
+                </ul>
+                <div class="contact-form">
+                    <form action="https://formspree.io/f/xoewjqnr" method="POST" id="contactForm">
+                        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
+                        <div class="row2">
+                            <div class="field"><input type="text" class="field-input" id="name" name="name" placeholder="Name *" required></div>
+                            <div class="field"><input type="email" class="field-input" id="email" name="email" placeholder="Email *" required></div>
+                        </div>
+                        <div class="field"><input type="text" class="field-input" id="subject" name="subject" placeholder="Subject *" required></div>
+                        <div class="field"><textarea class="field-input" id="message" name="message" rows="5" placeholder="Your message *" required></textarea></div>
+                        <button type="submit" class="btn-main" id="formSubmit">Send Message <i class="bi bi-arrow-up-right"></i></button>
+                        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </dialog>
+
+    <!-- JavaScript -->
+    <script src="assets/js/panels.js" defer></script>
+
+</body>
+</html>
